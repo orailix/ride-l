@@ -1,0 +1,7 @@
+/data/
+/tmp/
+/.venv/
+/model/
+__pycache__/
+*.py[codz]
+/paper/

@@ -1,0 +1,17 @@
+# Source: https://github.com/orailix/ride/blob/cb5c0b76d3bb251173d0b3297c574ef06d1d1580/configs/benchmark/best_models/lite/lstm.yaml
+# RIDE-L changes: select minimum-validation-MAE trial 16 from the Lite-aligned sweep, train for 10 epochs, and match the evaluation batch size.
+train:
+  batch_size: 512
+  lr: 0.0014628555580336528
+  weight_decay: 2.0114204942381883e-05
+  hidden_dim: 128
+  num_layers: 3
+  dropout: 0.25
+  static_hidden_dim: 128
+  static_out_dim: 64
+  head_hidden_dim: 128
+  epochs: 10
+  num_workers: 2
+  precision: bf16
+eval:
+  batch_size: 512

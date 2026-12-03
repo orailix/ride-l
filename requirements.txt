@@ -1,0 +1,22 @@
+# Pinned dependency set for Python 3.11.
+
+numpy==2.4.2
+pandas==3.0.0
+pyarrow==23.0.0
+PyYAML==6.0.3
+tqdm==4.67.3
+huggingface_hub==1.7.1
+
+# Gold dataset construction
+networkx==3.6.1
+scipy==1.17.0
+
+# Benchmark models
+xgboost==3.2.0
+torch==2.10.0
+torch-geometric==2.7.0
+optuna==4.3.0
+
+# Notebook visualization
+matplotlib==3.10.8
+contextily==1.7.0

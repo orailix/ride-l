@@ -1,0 +1,12 @@
+# Source: https://github.com/orailix/ride/blob/cb5c0b76d3bb251173d0b3297c574ef06d1d1580/configs/benchmark/best_models/lite/xgboost.yaml
+# RIDE-L changes: use Lite-aligned sweep trial 176.
+train:
+  n_estimators: 1200
+  max_depth: 12
+  learning_rate: 0.017852149941462628
+  subsample: 0.9
+  colsample_bytree: 0.7
+  min_child_weight: 20
+  reg_alpha: 0.1940573836548016
+  reg_lambda: 0.011857773893425669
+eval: {}

@@ -1,0 +1,18 @@
+# Source: https://github.com/orailix/ride/blob/cb5c0b76d3bb251173d0b3297c574ef06d1d1580/configs/benchmark/best_models/lite/gnn.yaml
+# RIDE-L changes: select minimum-validation-MAE trial 172 from the Lite-aligned sweep, train for 4 epochs, and match the evaluation batch size.
+train:
+  batch_size: 32
+  lr: 0.0002767024024362302
+  weight_decay: 2.555588124434063e-06
+  hidden_dim: 256
+  num_layers: 5
+  hetero_aggr: sum
+  use_layer_norm: true
+  gnn_dropout: 0.0
+  head_dropout: 0.15
+  edge_head_hidden_dim: 128
+  epochs: 4
+  num_workers: 2
+  precision: bf16
+eval:
+  batch_size: 32
